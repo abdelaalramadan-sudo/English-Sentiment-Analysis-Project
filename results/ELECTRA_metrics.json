@@ -1,0 +1,28 @@
+{
+  "model_name": "ELECTRA",
+  "model_id": "google/electra-small-discriminator",
+  "validation_metrics": {
+    "validation_loss": 0.26310834288597107,
+    "validation_accuracy": 0.9065483393841602,
+    "validation_precision": 0.8930882733626715,
+    "validation_recall": 0.9244372990353698,
+    "validation_f1": 0.9084924292297564
+  },
+  "test_metrics": {
+    "test_loss": 0.2691880464553833,
+    "test_accuracy": 0.9066953482118849,
+    "test_precision": 0.893959035519834,
+    "test_recall": 0.9236538976694347,
+    "test_f1": 0.9085638998682477,
+    "test_runtime": 11.5275,
+    "test_samples_per_second": 645.239,
+    "test_steps_per_second": 40.338
+  },
+  "training_time_seconds": 468.167976686,
+  "inference_time_seconds": 11.532283329999927,
+  "model_size_mb": 52.39431667327881,
+  "parameter_count": 13549314,
+  "max_length": 256,
+  "epochs": 2,
+  "seed": 42
+}

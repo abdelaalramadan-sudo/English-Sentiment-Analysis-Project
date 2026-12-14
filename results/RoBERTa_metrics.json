@@ -1,0 +1,28 @@
+{
+  "model_name": "RoBERTa",
+  "model_id": "FacebookAI/roberta-base",
+  "validation_metrics": {
+    "validation_loss": 0.2558649182319641,
+    "validation_accuracy": 0.9413742100309265,
+    "validation_precision": 0.9397011739594451,
+    "validation_recall": 0.9437299035369775,
+    "validation_f1": 0.941711229946524
+  },
+  "test_metrics": {
+    "test_loss": 0.27138277888298035,
+    "test_accuracy": 0.9356009680021511,
+    "test_precision": 0.928609062170706,
+    "test_recall": 0.9442807393517278,
+    "test_f1": 0.9363793332447868,
+    "test_runtime": 28.9193,
+    "test_samples_per_second": 257.198,
+    "test_steps_per_second": 16.079
+  },
+  "training_time_seconds": 1077.762194941,
+  "inference_time_seconds": 28.925007749000088,
+  "model_size_mb": 478.9143953323364,
+  "parameter_count": 124647170,
+  "max_length": 256,
+  "epochs": 2,
+  "seed": 42
+}
