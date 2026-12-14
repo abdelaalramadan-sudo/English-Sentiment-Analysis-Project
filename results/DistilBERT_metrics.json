@@ -1,0 +1,28 @@
+{
+  "model_name": "DistilBERT",
+  "model_id": "distilbert/distilbert-base-uncased",
+  "validation_metrics": {
+    "validation_loss": 0.2851221561431885,
+    "validation_accuracy": 0.8808659405674331,
+    "validation_precision": 0.8827326519634212,
+    "validation_recall": 0.8794212218649518,
+    "validation_f1": 0.8810738255033557
+  },
+  "test_metrics": {
+    "test_loss": 0.2899600863456726,
+    "test_accuracy": 0.8812852917450927,
+    "test_precision": 0.8795950985615344,
+    "test_recall": 0.8845432627913207,
+    "test_f1": 0.8820622412181114,
+    "test_runtime": 16.5279,
+    "test_samples_per_second": 450.027,
+    "test_steps_per_second": 28.134
+  },
+  "training_time_seconds": 472.68981714299997,
+  "inference_time_seconds": 16.53345772499995,
+  "model_size_mb": 258.9407787322998,
+  "parameter_count": 67694596,
+  "max_length": 256,
+  "epochs": 2,
+  "seed": 42
+}
