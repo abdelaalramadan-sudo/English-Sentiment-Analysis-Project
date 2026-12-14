@@ -1,0 +1,28 @@
+{
+  "model_name": "BERT",
+  "model_id": "google-bert/bert-base-uncased",
+  "validation_metrics": {
+    "validation_loss": 0.28490495681762695,
+    "validation_accuracy": 0.9275245394648379,
+    "validation_precision": 0.9217965653896961,
+    "validation_recall": 0.934887459807074,
+    "validation_f1": 0.928295862711188
+  },
+  "test_metrics": {
+    "test_loss": 0.2983517050743103,
+    "test_accuracy": 0.9230976068835709,
+    "test_precision": 0.9153745072273325,
+    "test_recall": 0.9330297347977498,
+    "test_f1": 0.9241178031308039,
+    "test_runtime": 29.1822,
+    "test_samples_per_second": 254.882,
+    "test_steps_per_second": 15.934
+  },
+  "training_time_seconds": 1044.217203806,
+  "inference_time_seconds": 29.187594884999953,
+  "model_size_mb": 418.35473442077637,
+  "parameter_count": 109483778,
+  "max_length": 256,
+  "epochs": 2,
+  "seed": 42
+}

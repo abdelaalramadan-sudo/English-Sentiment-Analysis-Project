@@ -1,0 +1,28 @@
+{
+  "model_name": "ALBERT",
+  "model_id": "albert/albert-base-v2",
+  "validation_metrics": {
+    "validation_loss": 0.2971120774745941,
+    "validation_accuracy": 0.9253731343283582,
+    "validation_precision": 0.9246190858059342,
+    "validation_recall": 0.9268488745980707,
+    "validation_f1": 0.9257326374949819
+  },
+  "test_metrics": {
+    "test_loss": 0.29786181449890137,
+    "test_accuracy": 0.9290131755848346,
+    "test_precision": 0.9265371306893798,
+    "test_recall": 0.9324939726761318,
+    "test_f1": 0.929506008010681,
+    "test_runtime": 50.5985,
+    "test_samples_per_second": 147.001,
+    "test_steps_per_second": 9.19
+  },
+  "training_time_seconds": 1414.652592386,
+  "inference_time_seconds": 50.60680398799991,
+  "model_size_mb": 46.75378131866455,
+  "parameter_count": 11685122,
+  "max_length": 256,
+  "epochs": 2,
+  "seed": 42
+}
